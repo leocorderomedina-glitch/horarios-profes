@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de Sesión</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+
+    body {
+      background-color: #0070f3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+
+
+    .navbar {
+      background-color: #a3d5ff;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      height: 60px;
+    }
+
+
+    .navbar img {
+      height: 40px;
+      width: auto;
+    }
+
+
+
+
+    .container {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+
+    .login-box {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 20px;
+      border: 4px solid #e0e0e0;
+      backdrop-filter: blur(8px);
+      color: white;
+      min-width: 300px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+
+    .login-box h1 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+
+    .login-box p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+
+    .buttons button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      background-color: white;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+
+    .buttons button:hover {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+  <div class="navbar">
+    <img src="logo.png" alt="Logo Piña">
+  </div>
+
+
+
+
+  <div class="container">
+    <div class="login-box">
+      <h1>¡Bienvenido, Profesor!</h1>
+      <p><strong>¿Cómo te gustaría iniciar sesión?</strong></p>
+      <div class="buttons">
+        <button onclick="location.href='admin.html'">Administrador</button>
+        <button onclick="location.href='profesor.html'">Profesor</button>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

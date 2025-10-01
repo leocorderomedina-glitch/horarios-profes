@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horarios</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #007bff;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+
+
+
+    .navbar {
+      background-color: #9ec9e8;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+
+    .navbar img {
+      height: 45px;
+    }
+
+
+
+
+    .container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+
+    .card {
+      background: linear-gradient(135deg, #3c89e8, #2d70c9);
+      padding: 30px 50px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+
+    .card h2 {
+      margin-bottom: 25px;
+      font-size: 20px;
+    }
+
+
+
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 60px;
+      justify-items: center;
+    }
+
+
+    .btn {
+      background: white;
+      color: black;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 120px;
+      text-align: center;
+    }
+
+
+    .btn:hover {
+      background: #f0f0f0;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="navbar">
+    <img src="logo.png" alt="Logo">
+  </div>
+
+
+
+
+  <div class="container">
+    <div class="card">
+      <h2>Haz clic para ver sus horarios</h2>
+      <div class="grid">
+        <button class="btn">1 AÑO</button>
+        <button class="btn">4 AÑO</button>
+        <button class="btn">2 AÑO</button>
+        <button class="btn">5 AÑO</button>
+        <button class="btn">3 AÑO</button>
+        <button class="btn">6 AÑO</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
